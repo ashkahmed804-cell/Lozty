@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahodty ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* Login Page */
+.box{
+    background:#fff;
+    padding:40px;
+    width:350px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+h2{
+    color:#ff1493;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    border:2px solid #ffc0cb;
+    outline:none;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#ff1493;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ff4fa1;
+}
+
+/* Second Page */
+#page2{
+    display:none;
+    width:100%;
+    height:100vh;
+    overflow:auto;
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+    color:white;
+}
+
+img{
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,255,255,.5);
+    margin-top:20px;
+}
+
+.text{
+    max-width:900px;
+    margin:30px auto;
+    padding:30px;
+    background:rgba(255,255,255,.15);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    line-height:2;
+    font-size:24px;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:white;
+    border-radius:10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Login -->
+
+<div class="box" id="login">
+
+<h2>❤️🌙 Shahodty</h2>
+
+<input
+type="password"
+id="pass"
+placeholder="Enter Password">
+
+<button onclick="checkPass()">Login</button>
+
+</div>
+
+<!-- Second Page -->
+
+<div id="page2">
+
+<audio id="music" loop>
+    <source src="audio/WhatsApp Audio 2026-06-26 at 4.18.15 PM.mpeg" type="audio/mpeg">
+</audio>
+
+<img src="imges/WhatsApp Image 2026-06-26 at 4.11.29 PM.jpeg" alt="My Love">
+
+<div class="text">
+
+النهارده ٢٦/٦/٢٠٢٦ المفروض انو يوم مميز و كدا 😂♥️
+بس انا عايزك اقولك أن كل يوم انتي معايا فيه هو يوم مميز وكل يوم بحبك عن اليوم اللي قبلو ي شهودتي 🫂♥️
+وكل يوم ثقتي بتزيد فيكي ي روح قلبي ♥️
+وعايز اقولك ربنا يخليكي ليا ي روح قلبي ميحرمنيش منك ابدا وتفضلي معايا العمر كلو ي ام حب ي قمر انتي 🌚♥️ 
+وعمري ما هستغنا عنك ولا هبص لحد غيرك انتي الأولي و الاخيره عشت معاكي احلا ايام حياتي وجربت معاكي كل حاجه البدايات و النهايات وان شاء الله مفيش نهايات تاني ومش هبعد عنك ابدا مش عايزك تخافي من حاجه طول منا فيا النفس ومش هسكت ولا هرتاح غير لما اشوفك منوره بيتي ي روح قلبي كان نفسي اكتب و اقول اكتر من كدا بس انا في الكورس انتي عارفه لما تصحي نقول و احلا كلام سوا اخر حاجه عايزك اقولك عليها انك وحشتيني اوي اوي اوي اوي اوي ينور عيني 👀🌚♥️
+</div>
+
+</div>
+
+<script>
+
+function checkPass() {
+
+    let password = document.getElementById("pass").value.trim();
+
+    if (password === "Lozty") {
+
+        document.getElementById("login").style.display = "none";
+        document.getElementById("page2").style.display = "block";
+
+        const music = document.getElementById("music");
+
+        music.play().catch(function(){});
+
+    } else {
+
+        alert("Wrong Password ❤️");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
